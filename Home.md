@@ -11,3 +11,5 @@
 [2021 12 01 (수) 회의록 - 상황 진행 보고](https://github.com/2unbini/42votes/wiki/2021-12-1-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 [2021 12 07 (화) 회의록 - 상황 진행 보고](https://github.com/2unbini/42votes/wiki/2021-12-7-(화)-회의록)
+
+[2021 12 18 (토) 회의록 - 상황 진행 보고](https://github.com/2unbini/42votes/wiki/2021-12-18-(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
